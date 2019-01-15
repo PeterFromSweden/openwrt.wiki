@@ -1,4 +1,5 @@
 # Openwrt v18.06.1 / Telldus 2.1.1
+I used this method for my Netgear WNDR3700_v2  
 
 ## Checkout code
 `cd ~`  
@@ -17,10 +18,10 @@
 `make -j9`
   
 ## Copy to target
-find . -name 'telldus*ipk'
+find . -name 'telldus*ipk'  
 scp <path above> root@192.168.1.1  # IP of router
 
-PROBLEM: telldusd missing!
+PROBLEM: telldusd missing!  
 root@NETGEAR:~# opkg files telldus-core
 Package telldus-core (2.1.1-1) is installed on root and has the following files:
 /usr/lib/libtelldus-core.so.2.1.1
