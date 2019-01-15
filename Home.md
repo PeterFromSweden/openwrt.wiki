@@ -21,7 +21,7 @@ I used this method for my Netgear WNDR3700_v2
 find . -name 'telldus*ipk'  
 scp <path above> root@192.168.1.1  # IP of router
 
-PROBLEM: telldusd missing!  
+PROBLEM: /etc/init.d/telldusd and /etc/tellstick.conf missing!  
 root@NETGEAR:~# opkg files telldus-core
 Package telldus-core (2.1.1-1) is installed on root and has the following files:
 /usr/lib/libtelldus-core.so.2.1.1
