@@ -1,0 +1,14 @@
+# Openwrt v18.06.1 / Telldus 2.1.1
+
+## Checkout code
+cd ~
+git clone git@github.com:PeterFromSweden/openwrt.git
+cd openwrt
+git checkout --track origin/v18.06.1.telldus
+
+## [Build](https://openwrt.org/docs/guide-developer/build-system/use-buildsystem)
+`./scripts/feeds update -a
+./scripts/feeds install -a
+make menuconfig`
+make defconfig
+make menuconfig
