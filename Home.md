@@ -9,7 +9,7 @@
 ## [Build](https://openwrt.org/docs/guide-developer/build-system/use-buildsystem)
 `./scripts/feeds update -a`  
 `./scripts/feeds install -a`  
-`make menuconfig` Set target (Som package warning will be there, ignore)  
+`make menuconfig` Set target (Some package warning will be there, ignore)  
 `make defconfig`  
 `make menuconfig` Set 'Global build settings'|'Compile with full language support', Utils|Telldus  
 ???????????????? (depends has to be checked before telldus appears?!? depends used wrong?)  
