@@ -12,4 +12,6 @@
 `make menuconfig` Set target (Som package warning will be there, ignore)  
 `make defconfig`  
 `make menuconfig` Set 'Global build settings'|'Compile with full language support', Utils|Telldus  
-????????????????
+???????????????? (depends has to be checked before telldus appears?!? depends used wrong?)  
+`make download`  
+`make -j9`
