@@ -31,7 +31,8 @@ _Ignore some original error from openwrt release, ERROR: please fix feeds/teleph
 `ssh root@192.168.1.1`  
 `opkg install telldus*ipk`  
 `/etc/init.d/telldusd start`  
-`cat /etc/tellstick.conf` [tellstick.conf](https://github.com/PeterFromSweden/openwrt/wiki/-etc-tellstick.conf) sample
+`cat /etc/tellstick.conf`  
+[tellstick.conf](https://github.com/PeterFromSweden/openwrt/wiki/-etc-tellstick.conf) sample
 ## Get a prebuilt and skip everything above
 [Telldus-core](https://drive.google.com/drive/folders/1JF_euemvxSa3BxpFWD-TzasbfdzOSYVR?usp=sharing)
 WNDR3700v2 and others may use package mips24kc
