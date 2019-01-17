@@ -12,7 +12,7 @@ I used this method for my Netgear WNDR3700_v2
 `./scripts/feeds install -a`  
 `make menuconfig` Set target (Some package error will be there, ignore)  
 `make defconfig`  
-`make menuconfig` Set 'Global build settings'|'Compile with full language support', Utils|Telldus  
+`make menuconfig` Set 'Global build settings'|'Compile with full language support', Utils|Telldus, argp-standalone 
 ???????????????? (depends has to be checked before telldus appears?!? depends used wrong?)  
 `make download`  
 `make -j9`
