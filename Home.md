@@ -34,6 +34,7 @@ _Ignore some original error from openwrt release, ERROR: please fix feeds/teleph
 `cat /etc/tellstick.conf` [tellstick.conf](https://github.com/PeterFromSweden/openwrt/wiki/-etc-tellstick.conf) sample
 
 ***
+Not up to date...
 ```
 root@NETGEAR:~# opkg files telldus-core
 Package telldus-core (2.1.2-1) is installed on root and has the following files:
