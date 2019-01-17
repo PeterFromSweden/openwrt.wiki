@@ -2,14 +2,14 @@
 I used this method for my Netgear WNDR3700_v2  
 
 ## [Prerequisites](https://openwrt.org/docs/guide-developer/build-system/install-buildsystem)
-Linux (I tested with Ubuntu 14 and 18)  
+Linux (I tested with Ubuntu 14 and 18) (virtual machine works fine)  
 `sudo apt-get update`  
 `sudo apt-get install build-essential subversion git-core libncurses5-dev zlib1g-dev gawk`  
 `sudo flex quilt libssl-dev xsltproc libxml-parser-perl mercurial bzr ecj cvs unzip`  
   
 ## Checkout code
 `cd ~`  
-`git clone git@github.com:PeterFromSweden/openwrt.git`  
+`git clone https://github.com/PeterFromSweden/openwrt.git`  
 `cd openwrt`  
 `git checkout --track origin/v18.06.1.telldus`  
   
@@ -25,12 +25,18 @@ _Ignore some original error from openwrt release, ERROR: please fix feeds/teleph
   
 ## Copy to target
 `find . -name 'telldus*ipk'`  
-`scp <path above> root@192.168.1.1`  # IP of router
+`scp <path above> root@192.168.1.1:/root`  # Use your IP of router
 
-PROBLEM: /etc/init.d/telldusd and /etc/tellstick.conf missing!  
+## Login to target and install
+`ssh root@192.168.1.1`  
+`opkg install telldus*ipk` 
+
+
+***
+
 root@NETGEAR:~# opkg files telldus-core
-Package telldus-core (2.1.1-1) is installed on root and has the following files:
-/usr/lib/libtelldus-core.so.2.1.1
+Package telldus-core (2.1.2-1) is installed on root and has the following files:
+/usr/lib/libtelldus-core.so.2.1.2
 /usr/lib/libtelldus-core.so
 /usr/sbin/telldusd
 /usr/sbin/tdadmin
@@ -39,4 +45,4 @@ Package telldus-core (2.1.1-1) is installed on root and has the following files:
 /usr/bin/tdtool
 /etc/udev/rules.d/05-tellstick.rules
 /etc/tellstick.conf
-/usr/include/telldus-core.h
+/usr/include/telldus-core.h"  
