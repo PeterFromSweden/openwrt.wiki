@@ -1,4 +1,3 @@
-# Openwrt v18.06.1 + Telldus 2.1.2
 I used this method for my Netgear WNDR3700_v2  
 
 ## [Prerequisites](https://openwrt.org/docs/guide-developer/build-system/install-buildsystem)
