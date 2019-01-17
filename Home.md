@@ -1,6 +1,12 @@
-# Openwrt v18.06.1 / Telldus 2.1.1
+# Openwrt v18.06.1 + Telldus 2.1.2
 I used this method for my Netgear WNDR3700_v2  
 
+## [Prerequisites](https://openwrt.org/docs/guide-developer/build-system/install-buildsystem)
+Linux (I tested with Ubuntu 14 and 18)  
+`sudo apt-get update`  
+`sudo apt-get install build-essential subversion git-core libncurses5-dev zlib1g-dev gawk`  
+`sudo flex quilt libssl-dev xsltproc libxml-parser-perl mercurial bzr ecj cvs unzip`  
+  
 ## Checkout code
 `cd ~`  
 `git clone git@github.com:PeterFromSweden/openwrt.git`  
@@ -8,18 +14,18 @@ I used this method for my Netgear WNDR3700_v2
 `git checkout --track origin/v18.06.1.telldus`  
   
 ## [Build](https://openwrt.org/docs/guide-developer/build-system/use-buildsystem)
+_Ignore some original error from openwrt release, ERROR: please fix feeds/telephony/net/freeswitch/Makefile - see logs/feeds/telephony/net/freeswitch/dump.txt for details_  
 `./scripts/feeds update -a`  
 `./scripts/feeds install -a`  
-`make menuconfig` Set target (Some package error will be there, ignore)  
+`make menuconfig` Set target to build.  
 `make defconfig`  
-`make menuconfig` Set 'Global build settings'|'Compile with full language support', Utils|Telldus, argp-standalone 
-???????????????? (depends has to be checked before telldus appears?!? depends used wrong?)  
+`make menuconfig` Set Utilites|telldus-core to M _(possibly 'Global build settings'|'Compile with full language support'?)_  
 `make download`  
 `make -j9`
   
 ## Copy to target
-find . -name 'telldus*ipk'  
-scp <path above> root@192.168.1.1  # IP of router
+`find . -name 'telldus*ipk'`  
+`scp <path above> root@192.168.1.1`  # IP of router
 
 PROBLEM: /etc/init.d/telldusd and /etc/tellstick.conf missing!  
 root@NETGEAR:~# opkg files telldus-core
