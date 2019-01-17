@@ -29,8 +29,8 @@ _Ignore some original error from openwrt release, ERROR: please fix feeds/teleph
 
 ## Login to target and install/configure
 `ssh root@192.168.1.1`  
-`opkg install telldus*ipk` 
-`/etc/init.d/telldusd start`
+`opkg install telldus*ipk`  
+`/etc/init.d/telldusd start`  
 `cat /etc/tellstick.conf` [tellstick.conf](https://github.com/PeterFromSweden/openwrt/wiki/-etc-tellstick.conf) sample
 
 ***
