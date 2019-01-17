@@ -35,19 +35,3 @@ _Ignore some original error from openwrt release, ERROR: please fix feeds/teleph
 ## Get a prebuilt and skip everything above
 [Telldus-core](https://drive.google.com/drive/folders/1JF_euemvxSa3BxpFWD-TzasbfdzOSYVR?usp=sharing)
 WNDR3700v2 and others may use package mips24kc
-***
-Not up to date...
-```
-root@NETGEAR:~# opkg files telldus-core
-Package telldus-core (2.1.2-1) is installed on root and has the following files:
-/usr/lib/libtelldus-core.so.2.1.2
-/usr/lib/libtelldus-core.so
-/usr/sbin/telldusd
-/usr/sbin/tdadmin
-/usr/lib/libtelldus-core.so.2
-/usr/share/telldus-core/helpers/udev.sh
-/usr/bin/tdtool
-/etc/udev/rules.d/05-tellstick.rules
-/etc/tellstick.conf
-/usr/include/telldus-core.h"  
-```
