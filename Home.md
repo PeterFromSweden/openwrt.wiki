@@ -27,10 +27,11 @@ _Ignore some original error from openwrt release, ERROR: please fix feeds/teleph
 `find . -name 'telldus*ipk'`  
 `scp <path above> root@192.168.1.1:/root`  # Use your IP of router
 
-## Login to target and install
+## Login to target and install/configure
 `ssh root@192.168.1.1`  
 `opkg install telldus*ipk` 
-
+`/etc/init.d/telldusd start`
+`cat /etc/tellstick.conf` tellstick.conf sample
 
 ***
 
