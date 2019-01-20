@@ -1,5 +1,5 @@
 ## Openwrt v18.06.1   Telldus 2.1.2  
-I used this method for my Netgear WNDR3700_v2  
+I used this method for my Netgear WNDR3700_v2 and Linksys WRT1900ACv2   
 
 ## [Prerequisites](https://openwrt.org/docs/guide-developer/build-system/install-buildsystem)
 Linux (I tested with Ubuntu 14 and 18) (virtual machine works fine)  
